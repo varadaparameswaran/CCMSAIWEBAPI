@@ -1,0 +1,32 @@
+﻿## .NET ##
+[Bb]in/
+[Oo]bj/
+*.user
+*.aps
+*.pch
+*.vspscc
+*_i.c
+*_p.c
+*.ncb
+*.suo
+*.tlb
+*.tlh
+*.bak
+*.cache
+*.ilk
+*.log
+*.lib
+*.sbr
+*.scc
+
+## VS ##
+.vs/
+_ReSharper*/
+*.rsuser
+*.sln.ide
+
+## Build outputs ##
+*/bin/
+*/obj/
+PubTmp/
+publish/
